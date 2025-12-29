@@ -1,0 +1,58 @@
+<head>
+  <!-- ...existing head elements... -->
+  <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- ...existing code... -->
+
+<!-- TARJA SUPERIOR -->
+<div class="topbar-dotelles">
+  <div class="topbar-messages">
+    <span>Café especial de produção familiar</span>
+    <span>Envio para todo o Brasil</span>
+    <span>Direto do Cerrado Mineiro</span>
+  </div>
+</div>
+
+<!-- ============================
+     HEADER PRINCIPAL
+     ============================ -->
+<header class="header-dotelles">
+  <div class="header-main">
+
+    <!-- Logo -->
+    <div class="logo-dotelles">
+      <a href="/" aria-label="Ir para a página inicial">
+        <img src="https://cdn.awsli.com.br/400x300/2908/2908849/logo/logo_600-oxpwq5zkoy.png" alt="Café DOTELLES">
+      </a>
+    </div>
+
+    <!-- Busca (form para acessibilidade) -->
+    <form class="search-dotelles" role="search" action="/busca" method="get">
+      <label for="site-search" class="sr-only">Buscar produtos</label>
+      <input id="site-search" name="q" type="search" placeholder="Digite o que você procura" autocomplete="off">
+      <button type="submit" aria-label="Buscar">🔍</button>
+    </form>
+
+    <!-- Ações -->
+    <nav class="header-actions" aria-label="Ações do usuário">
+      <a class="action-link" href="/contato">📞 Atendimento</a>
+
+      <div class="dropdown">
+        <button class="action-link dropdown-toggle" aria-haspopup="true" aria-expanded="false">👤 Entrar</button>
+        <div class="dropdown-menu" role="menu">
+          <a role="menuitem" href="/conta/login">Entrar</a>
+          <a role="menuitem" href="/conta/criar">Criar conta</a>
+        </div>
+      </div>
+
+      <a class="action-link cart" href="/carrinho/index" aria-label="Carrinho de compras">
+        🛒 <span class="cart-count" aria-hidden="true">0</span>
+      </a>
+    </nav>
+
+    <!-- Mobile menu toggle -->
+    <button class="mobile-toggle" aria-label="Abrir menu">☰</button>
+
+  </div>
+</header>
